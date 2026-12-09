@@ -4,8 +4,11 @@
 
 - Lab 6
 
-The lab we chose to go over was lab 6, The vending machien lab.
-In this lab we were tasked with creating a new drink object to go into a vending machien.
+The lab we chose to go over was lab 6, The vending machine lab.
+The first problem of the lab was to fix an error with the cash register so it could calculate money right.
+The second part we were tasked with creating was a new drink object to go into a vending machine.
+To do that we need to see how the others objects interacted in the lab and copy it to integrate the new drink
+
 
 - Dan
 The lab I enjoyed the most was lab 6, The vending machine lab.
