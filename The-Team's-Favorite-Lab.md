@@ -2,8 +2,13 @@
 
 # Question 1
 
+- Lab 6
+
+The lab we chose to go over was lab 6, The vending machien lab.
+In this lab we were tasked with creating a new drink object to go into a vending machien.
+
 - Dan
-The lab I enjoyed the most was lab 7, The vending machine lab.
+The lab I enjoyed the most was lab 6, The vending machine lab.
 The reason it was my favorite is because I felt like I actually did really well and that I didn't really need much help.
 One thing specifically that went well for me in that lab was creating the objects.
 Over all that lab gave me a good foundation for programming with objects.
