@@ -1,0 +1,1 @@
+During the course of this lab I have learned that teamwork is critical in group assignments in this course because 
