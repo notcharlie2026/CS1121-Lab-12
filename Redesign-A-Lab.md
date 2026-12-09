@@ -1,4 +1,4 @@
-Redesign Lab 10
+# Redesign Lab 10
 
 Set up your github and create a new repository with a partner.
 
@@ -14,11 +14,11 @@ Make pull requests to the main branch.
 
 Each member should reveiw eachother's pull request and then approve it and merge it into the main branch
 
-check in 1
+# check in 1
 
 repo configured correctley, and print code works 100 pts
 
-check in 2
+# check in 2
 
 Likes code correct and pull requests look good. 100 pts
 
